@@ -1,4 +1,4 @@
-# fly.toml app configuration file generated for todov2 on 2026-07-10T01:15:44Z
+# fly.toml app configuration file generated for todov2 on 2026-07-10T01:22:34Z
 #
 # See https://fly.io/docs/reference/configuration/ for information about how to use this file.
 #
@@ -9,7 +9,7 @@ primary_region = 'iad'
 [build]
 
 [http_service]
-  internal_port = 3000
+  internal_port = 8080
   force_https = true
   auto_stop_machines = 'stop'
   auto_start_machines = true
